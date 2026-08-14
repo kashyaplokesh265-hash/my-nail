@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NailTheory by Arneeb · Gallery</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Gallery image grid styling */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .gallery-item {
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-item .info {
+      padding: 18px 20px 22px;
+      text-align: center;
+    }
+
+    .gallery-item .info h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      margin-bottom: 4px;
+      color: #2d1f14;
+    }
+
+    .gallery-item .info p {
+      color: #7a6556;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    .gallery-badge {
+      background: #c9a96e;
+      color: #fff;
+      padding: 4px 14px;
+      border-radius: 30px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      display: inline-block;
+    }
+
+    /* fallback icon style (if no image) */
+    .gallery-item .icon-fallback {
+      background: #f8f2ec;
+      height: 260px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #c9a96e;
+    }
+
+    .gallery-item .icon-fallback i {
+      font-size: 4rem;
+      margin-bottom: 10px;
+    }
+
+    .gallery-item .icon-fallback span {
+      font-size: 0.9rem;
+      color: #7a6556;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="logo"><i class="fas fa-spa"></i> NailTheory</div>
+      <button class="hamburger" id="hamburgerBtn" aria-label="menu"><i class="fas fa-bars"></i></button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== GALLERY GRID WITH IMAGES ===== -->
+    <section class="container section-padding reveal">
+      <h2 class="section-title">Our <span>Gallery</span></h2>
+      <p class="section-subtitle">Explore our work — from elegant extensions to stunning nail art.</p>
+
+      <div class="gallery-grid">
+
+        <!-- 1. Nail Extensions -->
+        <div class="gallery-item">
+          <img src="images/nails extation.jpeg" alt="Nail Extensions" />
+          <div class="info">
+            <h4>Nail Extensions</h4>
+            <p>Gel &amp; acrylic masterpieces</p>
+           
+          </div>
+        </div>
+
+        <!-- 2. Nail Art -->
+        <div class="gallery-item">
+          <img src="images/nail art.jpeg" alt="Nail Art" />
+          <div class="info">
+            <h4>Nail Art</h4>
+            <p>Unique designs &amp; patterns</p>
+          </div>
+        </div>
+
+        <!-- 3. Manicure -->
+        <div class="gallery-item">
+          <img src="images/manicure.png" alt="Manicure" />
+          <div class="info">
+            <h4>Manicure</h4>
+            <p>Luxurious finish &amp; care</p>
+          </div>
+        </div>
+
+        <!-- 4. Pedicure -->
+        <div class="gallery-item">
+          <img src="images/pedicure.png" alt="Pedicure" />
+          <div class="info">
+            <h4>Pedicure</h4>
+            <p>Complete foot care</p>
+          </div>
+        </div>
+
+        <!-- 5. Eyelash Extensions -->
+        <div class="gallery-item">
+          <img src="images/nail design.png" alt="nail design" />
+          <div class="info">
+            <h4>Nail design</h4>
+            <p>Volume &amp; classic styles</p>
+          </div>
+        </div>
+
+        <!-- 6. gel nail -->
+        <div class="gallery-item">
+          <img src="images/gel-nail.png" alt="gel nail" />
+          <div class="info">
+            <h4>Gel Nail</h4>
+            <p>Amazing work</p>
+          </div>
+        </div>
+
+        <!-- 6. gel nail -->
+        <div class="gallery-item">
+          <img src="images/reception.jpg" alt="reception" />
+          <div class="info">
+            <h4>Reception</h4>
+            <p>Nail theory by arneeb</p>
+          </div>
+          
+      </div>
+    </section>
+
+    <!-- ===== GALLERY CTA ===== -->
+    <section class="container section-padding reveal">
+      <div style="background:#f8f2ec; border-radius: 60px; padding: 40px 30px; text-align:center;">
+        <h3 style="font-size:1.8rem; font-family:'Playfair Display',serif;">Want to see more? <i class="fas fa-camera" style="color:#c9a96e;"></i></h3>
+        <p style="margin:16px 0; color:#5d4a38;">Follow us on Instagram for daily updates and inspiration.</p>
+        <a href="#" class="btn" style="background:#d62976; box-shadow: 0 8px 20px rgba(214, 41, 118, 0.35);">
+          <i class="fab fa-instagram"></i> Follow Us
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4><i class="fas fa-spa" style="color:#c9a96e;"></i> NailTheory</h4>
+        <p style="color:#b8a694;">Flawless Nails. Timeless Style.</p>
+        <div class="social-icons" style="margin-top:12px;">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-tiktok"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <p>H-408 Ramesh Marg,<br/>C-Scheme, Jaipur</p>
+        <p style="margin-top:8px;"><i class="fas fa-clock" style="color:#c9a96e;"></i> 10:00 AM – 08:30 PM</p>
+        <p><i class="fas fa-phone" style="color:#c9a96e;"></i> +91 98765 43210</p>
+      </div>
+      <div>
+        <h4>Privacy</h4>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 NailTheory by Arneeb · All rights reserved.</div>
+  </footer>
+
+  <!-- ========== FLOATING BUTTONS ========== -->
+  <a href="#" class="whatsapp-float" id="whatsappBtn"><i class="fab fa-whatsapp"></i> <span>Chat</span></a>
+  <button class="back-to-top" id="backToTopBtn"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
